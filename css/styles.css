@@ -978,6 +978,20 @@ img {
 }
 
 /* ==========================================================================
+   Scroll Animations
+   ========================================================================== */
+.about-card, .comp-card, .team-card, .stat-num, .careers-box {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.about-card.animate-in, .comp-card.animate-in, .team-card.animate-in, .stat-num.animate-in, .careers-box.animate-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
 @media (max-width: 1024px) {
